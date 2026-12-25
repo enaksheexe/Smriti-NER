@@ -1,7 +1,8 @@
 <div align="center">
 
 #  Smriti-NER 
-**A Cognitive Gaming and Memory Assistance Platform for Elderly People Living with Dementia in North East India**
+**A Cognitive Gaming and Memory Assistance Platform for Elderly People Living with Dementia in North East India
+(your data is stored locally giving you all privacy :)**
 
 [![Live Demo](https://img.shields.io/badge/Live_Demo-Visit_Site-2ea44f?style=for-the-badge&logo=github)](https://enaksheexe.github.io/Smriti-NER/)
 [![GitHub Stars](https://img.shields.io/github/stars/enaksheexe/Smriti-NER?style=for-the-badge&logo=github&color=yellow)](https://github.com/enaksheexe/Smriti-NER/stargazers)
