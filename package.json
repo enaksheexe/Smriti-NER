@@ -1,0 +1,9 @@
+{
+  "name": "smriti-ner",
+  "version": "1.0.0",
+  "description": "Smriti NER — Cognitive gaming and memory assistance platform for dementia patients in North East India",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  }
+}
